@@ -1,0 +1,14 @@
+C:\Users\Mila\Desktop\sharpcalc\bin\Debug\net8.0\sharpcalc.exe
+C:\Users\Mila\Desktop\sharpcalc\bin\Debug\net8.0\sharpcalc.deps.json
+C:\Users\Mila\Desktop\sharpcalc\bin\Debug\net8.0\sharpcalc.runtimeconfig.json
+C:\Users\Mila\Desktop\sharpcalc\bin\Debug\net8.0\sharpcalc.dll
+C:\Users\Mila\Desktop\sharpcalc\bin\Debug\net8.0\sharpcalc.pdb
+C:\Users\Mila\Desktop\sharpcalc\obj\Debug\net8.0\sharpcalc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mila\Desktop\sharpcalc\obj\Debug\net8.0\sharpcalc.AssemblyInfoInputs.cache
+C:\Users\Mila\Desktop\sharpcalc\obj\Debug\net8.0\sharpcalc.AssemblyInfo.cs
+C:\Users\Mila\Desktop\sharpcalc\obj\Debug\net8.0\sharpcalc.csproj.CoreCompileInputs.cache
+C:\Users\Mila\Desktop\sharpcalc\obj\Debug\net8.0\sharpcalc.dll
+C:\Users\Mila\Desktop\sharpcalc\obj\Debug\net8.0\refint\sharpcalc.dll
+C:\Users\Mila\Desktop\sharpcalc\obj\Debug\net8.0\sharpcalc.pdb
+C:\Users\Mila\Desktop\sharpcalc\obj\Debug\net8.0\sharpcalc.genruntimeconfig.cache
+C:\Users\Mila\Desktop\sharpcalc\obj\Debug\net8.0\ref\sharpcalc.dll
