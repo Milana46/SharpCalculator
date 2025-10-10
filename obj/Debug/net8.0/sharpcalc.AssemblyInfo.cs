@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sharpcalc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d00683df0f7a19ca2667ecff1ddf2f684fa19ffd")]
 [assembly: System.Reflection.AssemblyProductAttribute("sharpcalc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sharpcalc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
